@@ -127,3 +127,48 @@ Dados	Onde visualizamos nossas tabelas.
 Modelo	Onde organizamos relacionamentos entre tabelas.
 
 Também existe o painel de Visualizações, onde encontramos gráficos, tabelas e cartões.
+
+
+Antes de avançar, quero explicar um conceito importante: no Power BI, os dados são a matéria-prima dos nossos relatórios.
+1. Entendendo a tela de Dados
+
+learn.microsoft.com
+
+
+Nessa tela, você consegue:
+- Visualizar os registros da tabela.
+- Conferir os nomes das colunas.
+- Verificar os tipos de dados.
+- Identificar possíveis erros nas informações.
+Observe também o painel à direita, chamado Dados (ou Campos em versões anteriores). Nele deve aparecer nossa tabela Atendimentos.
+2. Entendendo os tipos de dados
+Cada coluna possui um tipo de informação.
+Coluna	Tipo de dado
+Paciente	Texto
+Espécie	Texto
+Idade	Número inteiro
+Valor	Número inteiro ou decimal
+
+Isso é importante porque o Power BI precisa saber como interpretar cada informação.
+
+Por exemplo:
+- Idade pode ser utilizada em cálculos.
+- Valor pode ser somado.
+- Espécie pode ser utilizada para separar cães e gatos.
+3. Vamos conferir sua tabela
+Quero que você faça uma pequena verificação:
+1. Clique na coluna Paciente.
+2. Observe a opção Tipo de dados na barra superior.
+3. Faça o mesmo com Idade.
+4. Confira também a coluna Valor.
+Não precisa alterar nada se os tipos já estiverem corretos.
+4. Nosso primeiro conceito de análise de dados
+Imagine que o responsável pela clínica pergunte:
+
+"Quantos cães e gatos foram atendidos?"
+
+Temos oito registros na tabela:
+- 4 cães.
+- 4 gatos.
+- 8 atendimentos no total.
+O Power BI consegue transformar essas informações em um gráfico automaticamente.
