@@ -40,3 +40,68 @@ Vamos conferir antes de avançar!
 Quero acompanhar sua tela para não pularmos nenhuma etapa.
 
 
+
+Aula 02 — Etapa 2: conhecendo os dados
+1. Vamos observar nossa tabela
+Na tela Dados, você deverá encontrar a tabela Pacientes, com as seguintes colunas:
+- Paciente
+- Espécie
+- Idade
+- Consulta (R$)
+Cada linha representa um paciente. Cada coluna representa uma informação sobre ele.
+
+Isso é um conceito fundamental em análise de dados.
+2. Vamos criar nossa primeira medida
+Uma das funcionalidades mais importantes do Power BI é criar cálculos automaticamente.
+
+Imagine que você queira saber:
+
+Quanto sua clínica faturou com as consultas registradas?
+
+Para isso, vamos criar uma medida.
+1. Na parte superior, procure a opção Modelagem.
+2. Clique em Nova medida.
+3. Aparecerá uma barra para digitar uma fórmula.
+4. Digite:
+Faturamento Total = SUM(Pacientes[Consulta (R$)])
+
+
+5. Pressione Enter.
+
+
+
+
+
+
+
+
+datadice.io
+
+
+Conceito importante
+Essa linguagem se chama DAX (Data Analysis Expressions).
+
+Ela é utilizada para criar cálculos, indicadores e análises dentro do Power BI.
+
+Nossa fórmula significa:
+- Faturamento Total: nome da medida.
+- SUM: função que soma os valores.
+- Pacientes: nome da tabela.
+- Consulta (R$): coluna que contém os valores das consultas.
+3. Seu primeiro desafio
+Considerando os cinco pacientes da nossa tabela, qual será o faturamento total?
+Qual é o resultado da soma das cinco consultas?
+
+R$ 670,00
+
+x R$ 870,00
+
+R$ 920,00
+
+R$ 1.000,00
+
+Conferir respostaResposta correta!
+Isso mesmo! R$ 870,00. Você acabou de aplicar um conceito fundamental do Power BI.
+
+Depois desse exercício, vamos criar nosso primeiro cartão visual (Card), que mostrará o faturamento total da clínica automaticamente.
+
