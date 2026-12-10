@@ -105,3 +105,32 @@ Isso mesmo! R$ 870,00. Você acabou de aplicar um conceito fundamental do Power 
 
 Depois desse exercício, vamos criar nosso primeiro cartão visual (Card), que mostrará o faturamento total da clínica automaticamente.
 
+Aula 02 — Etapa 3: criando nosso primeiro indicador (Card)
+Agora vamos transformar aquele cálculo em uma informação visual.
+
+Objetivo: exibir o faturamento total da clínica em um cartão no painel.
+1. Volte para a tela Relatório
+Na barra lateral esquerda, clique no ícone de Relatório (geralmente o primeiro ícone, com aparência de gráfico).
+2. Inserir um cartão
+1. No painel Visualizações, procure o visual chamado Cartão (Card).
+2. Clique nele.
+3. Um cartão vazio aparecerá na página.
+4. No painel Dados, localize a medida Faturamento Total.
+5. Arraste essa medida para o campo de dados do cartão.
+
+
+
+
+
+learn.microsoft.com
+
+
+3. Resultado esperado
+FATURAMENTO TOTAL
+R$ 870,00
+Exemplo do nosso primeiro indicador.
+Pronto! Você acabou de criar seu primeiro indicador visual no Power BI.
+4. Vamos conferir
+Você conseguiu encontrar o visual Cartão e inserir a medida Faturamento Total?
+
+
