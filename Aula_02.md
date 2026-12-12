@@ -133,4 +133,5 @@ Pronto! Você acabou de criar seu primeiro indicador visual no Power BI.
 4. Vamos conferir
 Você conseguiu encontrar o visual Cartão e inserir a medida Faturamento Total?
 
+Sim
 
